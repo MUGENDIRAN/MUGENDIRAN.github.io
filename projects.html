@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Portfolio</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="assets/icons/icon-192.png">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Mugendiran</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>System Case Studies</h1>
+        <p>Architectural deep-dives into high-scale distributed systems.</p>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card">
+                <div class="project-img architecture-visual"
+                    style="width: 100%; height: 220px; background: var(--bg-light);">
+                    <div
+                        style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: var(--accent); font-family: var(--font-mono); font-size: 1.5rem;">
+                        KEY-VALUE STORE</div>
+                </div>
+                <div class="project-content">
+                    <div class="project-tech">Go • Raft • RocksDB</div>
+                    <h3>Distributed Key-Value Store</h3>
+                    <p>A strongly consistent, distributed key-value store using Raft for consensus and RocksDB for
+                        storage engine. Handles node failures automatically.</p>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card">
+                <div class="project-img architecture-visual"
+                    style="width: 100%; height: 220px; background: var(--bg-light);">
+                    <div
+                        style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: var(--accent); font-family: var(--font-mono); font-size: 1.5rem;">
+                        STREAMING CDN</div>
+                </div>
+                <div class="project-content">
+                    <div class="project-tech">Rust • WebRTC • UDP</div>
+                    <h3>Global Video Streaming CDN</h3>
+                    <p>Designed a custom CDN for low-latency video streaming. implemented adaptive bitrate streaming and
+                        edge caching strategies.</p>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card">
+                <div class="project-img architecture-visual"
+                    style="width: 100%; height: 220px; background: var(--bg-light);">
+                    <div
+                        style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: var(--accent); font-family: var(--font-mono); font-size: 1.5rem;">
+                        ANALYTICS</div>
+                </div>
+                <div class="project-content">
+                    <div class="project-tech">Kafka • Flink • ClickHouse</div>
+                    <h3>Real-time Analytics Pipeline</h3>
+                    <p>Ingests 1M+ events/second. Uses Kafka for event streaming and Flink for stateful windowed
+                        aggregations.</p>
+                </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card">
+                <div class="project-img architecture-visual"
+                    style="width: 100%; height: 220px; background: var(--bg-light);">
+                    <div
+                        style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: var(--accent); font-family: var(--font-mono); font-size: 1.5rem;">
+                        PAYMENT GW</div>
+                </div>
+                <div class="project-content">
+                    <div class="project-tech">Java • Idempotency • ACID</div>
+                    <h3>Fault-Tolerant Payment Gateway</h3>
+                    <p>A robust payment processing system ensuring exactly-once delivery guarantees through idempotency
+                        keys and distributed locking.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mugendiran. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
